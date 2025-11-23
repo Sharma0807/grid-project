@@ -1,0 +1,21 @@
+body {
+
+    
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.row {
+    padding: 3px;
+    border: 1px solid black;
+    margin: px;
+    height: 5px;
+    width: 5px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(40, 1fr);
+}
